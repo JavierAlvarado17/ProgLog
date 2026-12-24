@@ -1,0 +1,276 @@
+{
+  "cadenas": [
+    {
+      "id": "dominadas",
+      "nombre": "Dominadas",
+      "ejercicioPlan": "Pull-ups / Chin-ups",
+      "patron": "tiron_vertical",
+      "pasos": [
+        {
+          "orden": 1,
+          "ejercicioId": "scapular-pull",
+          "nombre": "Scapular Pull",
+          "nivel": "principiante",
+          "enlace": "https://youtu.be/FgYoc4O-cio?t=1m21s"
+        },
+        {
+          "orden": 2,
+          "ejercicioId": "pull-up-negative",
+          "nombre": "Pull Up Negative",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=gbPURTSxQLY"
+        },
+        {
+          "orden": 3,
+          "ejercicioId": "pull-up",
+          "nombre": "Pull Up",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=30NjUye3y6Q"
+        },
+        {
+          "orden": 4,
+          "ejercicioId": "c2b-pull-up",
+          "nombre": "C2B Pull Up",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=PmdNNN8nLGI"
+        },
+        {
+          "orden": 5,
+          "ejercicioId": "archer-pull-up",
+          "nombre": "Archer Pull Up",
+          "nivel": "intermedio",
+          "enlace": "https://youtu.be/vdjWgw98EeI?t=1m52s"
+        },
+        {
+          "orden": 6,
+          "ejercicioId": "oa-pull-up-neg",
+          "nombre": "OA Pull Up Neg",
+          "nivel": "intermedio",
+          "enlace": "https://www.youtube.com/watch?v=QhJzZAJjcXg"
+        },
+        {
+          "orden": 7,
+          "ejercicioId": "one-arm-pull-up",
+          "nombre": "One Arm Pull Up",
+          "nivel": "avanzado",
+          "enlace": "https://www.youtube.com/watch?v=vdjWgw98EeI"
+        }
+      ]
+    },
+    {
+      "id": "flexiones",
+      "nombre": "Flexiones",
+      "ejercicioPlan": "Push-ups",
+      "patron": "empuje_horizontal",
+      "pasos": [
+        {
+          "orden": 1,
+          "ejercicioId": "incline-push-up",
+          "nombre": "Incline Push Up",
+          "nivel": "principiante",
+          "enlace": "https://youtu.be/4dF1DOWzf20?t=3m56s"
+        },
+        {
+          "orden": 2,
+          "ejercicioId": "push-up",
+          "nombre": "Push Up",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=IODxDxX7oi4"
+        },
+        {
+          "orden": 3,
+          "ejercicioId": "diamond-push-up",
+          "nombre": "Diamond Push Up",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=_4EGPVJuqfA"
+        },
+        {
+          "orden": 4,
+          "ejercicioId": "pp-push-up",
+          "nombre": "PP Push Up",
+          "nivel": "principiante",
+          "enlace": "http://www.youtube.com/watch?v=Cdmg0CfMZeo"
+        },
+        {
+          "orden": 5,
+          "ejercicioId": "archer-push-up",
+          "nombre": "Archer Push Up",
+          "nivel": "principiante",
+          "enlace": "https://youtu.be/dyDBGkJWgZE?list=PLBF8536CA2AB746EC&t=19"
+        },
+        {
+          "orden": 6,
+          "ejercicioId": "incline-oa-pu",
+          "nombre": "Incline OA PU",
+          "nivel": "intermedio",
+          "enlace": null
+        },
+        {
+          "orden": 7,
+          "ejercicioId": "straddle-oa-pu",
+          "nombre": "Straddle OA PU",
+          "nivel": "intermedio",
+          "enlace": "https://youtu.be/75LWvxsorKI?t=180"
+        },
+        {
+          "orden": 8,
+          "ejercicioId": "one-arm-push-up",
+          "nombre": "One Arm Push Up",
+          "nivel": "intermedio",
+          "enlace": "https://youtu.be/MlRCAJbwjMs?t=65"
+        }
+      ]
+    },
+    {
+      "id": "fondos",
+      "nombre": "Fondos",
+      "ejercicioPlan": "Push-ups / Dips (día 2)",
+      "patron": "empuje_vertical",
+      "pasos": [
+        {
+          "orden": 1,
+          "ejercicioId": "sup-hold",
+          "nombre": "Sup Hold",
+          "nivel": "principiante",
+          "enlace": "http://antranik.org/wp-content/uploads/2014/01/antranik-holding-support-hold-on-parallel-bars.jpg"
+        },
+        {
+          "orden": 2,
+          "ejercicioId": "dip-neg",
+          "nombre": "Dip Neg",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=jWHKAXYNKfw"
+        },
+        {
+          "orden": 3,
+          "ejercicioId": "dip",
+          "nombre": "Dip",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=2z8JmcrW-As"
+        },
+        {
+          "orden": 4,
+          "ejercicioId": "tuck-l-sit-dip",
+          "nombre": "Tuck L-Sit Dip",
+          "nivel": "principiante",
+          "enlace": null
+        },
+        {
+          "orden": 5,
+          "ejercicioId": "l-sit-dip",
+          "nombre": "L-Sit Dip",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=q4hdSdt8fHk"
+        }
+      ]
+    },
+    {
+      "id": "elevaciones-colgado",
+      "nombre": "Elevaciones de piernas colgado",
+      "ejercicioPlan": "Hanging Knee Raises",
+      "patron": "core",
+      "pasos": [
+        {
+          "orden": 1,
+          "ejercicioId": "hanging-knees-to-chest",
+          "nombre": "Hanging Knees to Chest",
+          "nivel": "principiante",
+          "enlace": null
+        },
+        {
+          "orden": 2,
+          "ejercicioId": "hanging-leg-raise-t2b",
+          "nombre": "Hanging Leg Raise T2B",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=at_A-H6JTGk"
+        },
+        {
+          "orden": 3,
+          "ejercicioId": "ankle-weight-hlr-t2b",
+          "nombre": "Ankle Weight HLR T2B",
+          "nivel": "principiante",
+          "enlace": null
+        },
+        {
+          "orden": 4,
+          "ejercicioId": "one-arm-hlr-t2b",
+          "nombre": "One Arm HLR T2B",
+          "nivel": "principiante",
+          "enlace": null
+        }
+      ]
+    },
+    {
+      "id": "sentadilla-unilateral",
+      "nombre": "Sentadilla y variantes a una pierna",
+      "ejercicioPlan": "Bulgarian Split Squat",
+      "patron": "piernas",
+      "provisional": true,
+      "pasos": [
+        {
+          "orden": 1,
+          "ejercicioId": "assisted-squat",
+          "nombre": "Assisted Squat",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=OuR_Fp7AB0c"
+        },
+        {
+          "orden": 2,
+          "ejercicioId": "parallel-squat",
+          "nombre": "Parallel Squat",
+          "nivel": "principiante",
+          "enlace": null
+        },
+        {
+          "orden": 3,
+          "ejercicioId": "full-squat",
+          "nombre": "Full Squat",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=zJBLDJMJiDE"
+        },
+        {
+          "orden": 4,
+          "ejercicioId": "split-squat",
+          "nombre": "Split Squat",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=NmyiMb2XYAM"
+        },
+        {
+          "orden": 5,
+          "ejercicioId": "bulgarian-split-squat",
+          "nombre": "Bulgarian Split Squat",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=kkdmHTASZg8&feature=youtu.be&t=1m15s"
+        },
+        {
+          "orden": 6,
+          "ejercicioId": "cossack-squat",
+          "nombre": "Cossack Squat",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=YvxmS5BIPi8"
+        },
+        {
+          "orden": 7,
+          "ejercicioId": "partial-pistol-squat",
+          "nombre": "Partial Pistol Squat",
+          "nivel": "principiante",
+          "enlace": "https://www.youtube.com/watch?v=z8uO1zYI4Xk"
+        },
+        {
+          "orden": 8,
+          "ejercicioId": "assisted-pistol-squat",
+          "nombre": "Assisted Pistol Squat",
+          "nivel": "principiante",
+          "enlace": null
+        },
+        {
+          "orden": 9,
+          "ejercicioId": "pistol-squat",
+          "nombre": "Pistol Squat",
+          "nivel": "principiante",
+          "enlace": "https://youtu.be/0SN8ZaxOBpA?t=30s"
+        }
+      ]
+    }
+  ]
+}

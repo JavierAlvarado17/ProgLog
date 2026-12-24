@@ -1,0 +1,582 @@
+{
+  "fuente": "Rutina_Calistenia_Registro_RIR.xlsx (hojas Plan_y_RIR y Registro)",
+  "diasPorSemana": 3,
+  "notaMotor": "Solo los ejercicios con progresion.tipo 'peso' o 'variante' tienen siguiente paso. 'reps' y 'mantenimiento' no lo tienen. Los de mantenimiento no tienen RIR objetivo ni sugerencias.",
+  "bloques": [
+    {
+      "id": "A",
+      "nombre": "Pierna + Tirón",
+      "formato": "normal"
+    },
+    {
+      "id": "B",
+      "nombre": "Cadena posterior + Empuje",
+      "formato": "normal"
+    },
+    {
+      "id": "C",
+      "nombre": "Hombro + Core",
+      "formato": "normal"
+    },
+    {
+      "id": "D",
+      "nombre": "Estética V + Brazos",
+      "formato": "normal"
+    },
+    {
+      "id": "E",
+      "nombre": "Prehab / Postura",
+      "formato": "circuito",
+      "vueltas": 2
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "bulgarian-split-squat",
+      "nombre": "Bulgarian Split Squat",
+      "bloque": "A",
+      "series": {
+        "min": 3,
+        "max": 3
+      },
+      "porLado": true,
+      "rango": [
+        6,
+        12
+      ],
+      "descansoSeg": [
+        90,
+        120
+      ],
+      "rirObjetivo": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "progresion": {
+        "tipo": "variante",
+        "cadena": "sentadilla-unilateral"
+      },
+      "estadoInicial": {
+        "ejercicioId": "bulgarian-split-squat"
+      },
+      "express": {
+        "series": 2,
+        "descansoSeg": [
+          45,
+          60
+        ]
+      }
+    },
+    {
+      "id": "pull-ups",
+      "nombre": "Pull-ups / Chin-ups",
+      "bloque": "A",
+      "series": {
+        "min": 3,
+        "max": 3
+      },
+      "porLado": false,
+      "rango": [
+        5,
+        12
+      ],
+      "descansoSeg": [
+        90,
+        120
+      ],
+      "rirObjetivo": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "progresion": {
+        "tipo": "variante",
+        "cadena": "dominadas"
+      },
+      "estadoInicial": {
+        "ejercicioId": "pull-up"
+      },
+      "express": {
+        "series": 2,
+        "descansoSeg": [
+          45,
+          60
+        ]
+      }
+    },
+    {
+      "id": "single-leg-rdl",
+      "nombre": "Single Leg RDL",
+      "bloque": "B",
+      "series": {
+        "min": 3,
+        "max": 3
+      },
+      "porLado": true,
+      "rango": [
+        8,
+        12
+      ],
+      "descansoSeg": [
+        90,
+        120
+      ],
+      "rirObjetivo": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "progresion": {
+        "tipo": "reps"
+      },
+      "estadoInicial": null,
+      "express": {
+        "series": 2,
+        "descansoSeg": [
+          45,
+          60
+        ]
+      },
+      "notas": "Sin mancuerna (peso corporal). Progresa por reps dentro del rango; al llegar al tope no hay siguiente paso y la sugerencia es aumentar la tensión (tempo, pausa)."
+    },
+    {
+      "id": "flexiones",
+      "nombre": "Push-ups",
+      "bloque": "B",
+      "dias": [
+        1,
+        3
+      ],
+      "series": {
+        "min": 3,
+        "max": 3
+      },
+      "porLado": false,
+      "rango": [
+        6,
+        12
+      ],
+      "descansoSeg": [
+        90,
+        120
+      ],
+      "rirObjetivo": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "progresion": {
+        "tipo": "variante",
+        "cadena": "flexiones"
+      },
+      "estadoInicial": {
+        "ejercicioId": "push-up"
+      },
+      "express": {
+        "series": 2,
+        "descansoSeg": [
+          45,
+          60
+        ]
+      }
+    },
+    {
+      "id": "fondos",
+      "nombre": "Dips",
+      "bloque": "B",
+      "dias": [
+        2
+      ],
+      "series": {
+        "min": 3,
+        "max": 3
+      },
+      "porLado": false,
+      "rango": [
+        6,
+        12
+      ],
+      "descansoSeg": [
+        90,
+        120
+      ],
+      "rirObjetivo": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "progresion": {
+        "tipo": "variante",
+        "cadena": "fondos"
+      },
+      "estadoInicial": {
+        "ejercicioId": "dip",
+        "confirmar": true
+      },
+      "express": {
+        "series": 2,
+        "descansoSeg": [
+          45,
+          60
+        ]
+      }
+    },
+    {
+      "id": "ohp-una-mano",
+      "nombre": "Single Arm OHP",
+      "bloque": "C",
+      "series": {
+        "min": 3,
+        "max": 3
+      },
+      "porLado": true,
+      "rango": [
+        6,
+        12
+      ],
+      "descansoSeg": [
+        90,
+        120
+      ],
+      "rirObjetivo": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "progresion": {
+        "tipo": "peso",
+        "escalera": "mancuerna_A"
+      },
+      "estadoInicial": {
+        "pesoKg": 8.75
+      }
+    },
+    {
+      "id": "elevaciones-colgado",
+      "nombre": "Hanging Knee Raises",
+      "bloque": "C",
+      "series": {
+        "min": 2,
+        "max": 3
+      },
+      "porLado": false,
+      "rango": [
+        8,
+        15
+      ],
+      "descansoSeg": [
+        60,
+        90
+      ],
+      "rirObjetivo": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "progresion": {
+        "tipo": "variante",
+        "cadena": "elevaciones-colgado"
+      },
+      "estadoInicial": {
+        "ejercicioId": "hanging-knees-to-chest"
+      },
+      "express": {
+        "series": {
+          "min": 1,
+          "max": 2
+        },
+        "descansoSeg": [
+          45,
+          45
+        ],
+        "opcional": true
+      },
+      "notas": "Antes el plan decía 'Hanging Knee / Leg Raises' para elegir piernas flectadas o extendidas. La progresión es pasar a piernas extendidas; en la cadena el siguiente paso es Hanging Leg Raise T2B (toes to bar), un salto mayor que una elevación recta parcial."
+    },
+    {
+      "id": "elevaciones-laterales",
+      "nombre": "Elevaciones laterales",
+      "bloque": "D",
+      "series": {
+        "min": 2,
+        "max": 3
+      },
+      "porLado": false,
+      "rango": [
+        12,
+        20
+      ],
+      "descansoSeg": [
+        60,
+        90
+      ],
+      "rirObjetivo": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "progresion": {
+        "tipo": "peso",
+        "escalera": "mancuerna_B"
+      },
+      "estadoInicial": {
+        "pesoKg": 3.75
+      }
+    },
+    {
+      "id": "curl-biceps",
+      "nombre": "Curl de bíceps",
+      "bloque": "D",
+      "series": {
+        "min": 2,
+        "max": 3
+      },
+      "porLado": false,
+      "rango": [
+        8,
+        15
+      ],
+      "descansoSeg": [
+        60,
+        90
+      ],
+      "rirObjetivo": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "progresion": {
+        "tipo": "peso",
+        "escalera": "mancuerna_A"
+      },
+      "estadoInicial": {
+        "pesoKg": 8.75
+      }
+    },
+    {
+      "id": "extension-triceps",
+      "nombre": "Extensión de tríceps",
+      "bloque": "D",
+      "series": {
+        "min": 2,
+        "max": 2
+      },
+      "porLado": false,
+      "rango": [
+        10,
+        15
+      ],
+      "descansoSeg": [
+        60,
+        90
+      ],
+      "rirObjetivo": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "progresion": {
+        "tipo": "peso",
+        "escalera": "mancuerna_A"
+      },
+      "estadoInicial": null,
+      "notas": "El plan dice 2 series, pero en el registro de ejemplo hizo 3.",
+      "pendiente": "peso actual en kg (usa la mancuerna más pesada)"
+    },
+    {
+      "id": "face-pull",
+      "nombre": "Face Pull (mancuerna, un brazo)",
+      "bloque": "E",
+      "series": {
+        "min": 2,
+        "max": 2
+      },
+      "porLado": true,
+      "rango": [
+        12,
+        20
+      ],
+      "descansoSeg": [
+        30,
+        45
+      ],
+      "rirObjetivo": [
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "progresion": {
+        "tipo": "peso",
+        "escalera": "mancuerna_A"
+      },
+      "estadoInicial": null,
+      "pendiente": "peso actual en kg (usa la mancuerna más pesada)"
+    },
+    {
+      "id": "calf-raise-una-pierna",
+      "nombre": "Single Leg Calf Raise",
+      "bloque": "E",
+      "series": {
+        "min": 2,
+        "max": 2
+      },
+      "porLado": true,
+      "rango": [
+        12,
+        20
+      ],
+      "descansoSeg": [
+        30,
+        45
+      ],
+      "rirObjetivo": null,
+      "progresion": {
+        "tipo": "mantenimiento"
+      },
+      "estadoInicial": null
+    },
+    {
+      "id": "hip-hike",
+      "nombre": "Hip Hike",
+      "bloque": "E",
+      "series": {
+        "min": 2,
+        "max": 2
+      },
+      "porLado": true,
+      "rango": [
+        10,
+        15
+      ],
+      "descansoSeg": [
+        30,
+        45
+      ],
+      "rirObjetivo": null,
+      "progresion": {
+        "tipo": "mantenimiento"
+      },
+      "estadoInicial": null
+    },
+    {
+      "id": "chin-tucks",
+      "nombre": "Chin Tucks",
+      "bloque": "E",
+      "series": {
+        "min": 2,
+        "max": 2
+      },
+      "porLado": false,
+      "rango": [
+        8,
+        12
+      ],
+      "descansoSeg": [
+        30,
+        45
+      ],
+      "rirObjetivo": null,
+      "progresion": {
+        "tipo": "mantenimiento"
+      },
+      "estadoInicial": null,
+      "notas": "Hold de 2-3 s por repetición."
+    }
+  ]
+}

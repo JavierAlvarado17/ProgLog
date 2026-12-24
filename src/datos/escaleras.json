@@ -1,0 +1,30 @@
+{
+  "fuente": "Rutina_Calistenia_Registro_RIR.xlsx (hoja Progresion_Discos)",
+  "unidad": "kg",
+  "nota": "Pesos expresados solo en discos, sin contar la barra. En ejercicios unilaterales, una diferencia de 1.25 kg entre lados es segura si hay control.",
+  "inventario": { "discos_2_5_kg": 6, "discos_1_25_kg": 4 },
+  "escaleras": [
+    {
+      "id": "mancuerna_A",
+      "nombre": "Mancuerna A (pesada)",
+      "pasos": [
+        { "kg": 7.5, "discos": "2×2.5 + 2×1.25" },
+        { "kg": 8.75, "discos": "3×2.5 + 1×1.25" },
+        { "kg": 10, "discos": "4×2.5" },
+        { "kg": 11.25, "discos": "4×2.5 + 1×1.25" },
+        { "kg": 12.5, "discos": "4×2.5 + 2×1.25" },
+        { "kg": 15, "discos": "5×2.5 + 2×1.25" },
+        { "kg": 17.5, "discos": "6×2.5 + 2×1.25" }
+      ]
+    },
+    {
+      "id": "mancuerna_B",
+      "nombre": "Mancuerna B (ligera, elevaciones laterales)",
+      "pasos": [
+        { "kg": 2.5, "discos": "2×1.25" },
+        { "kg": 3.75, "discos": "1×2.5 + 1×1.25" },
+        { "kg": 5, "discos": "2×2.5" }
+      ]
+    }
+  ]
+}

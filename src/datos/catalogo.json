@@ -1,0 +1,2227 @@
+{
+  "version_origen": "5.4",
+  "ejercicios": [
+    {
+      "id": "tuck-back-lever",
+      "nombre": "Tuck Back Lever",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=LfyGMZh-Bz4",
+      "tipoEnlace": "youtube",
+      "celda": "D14"
+    },
+    {
+      "id": "adv-tuck-back-lever",
+      "nombre": "Adv Tuck Back Lever",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=CqMDxeYvQeY",
+      "tipoEnlace": "youtube",
+      "celda": "D15"
+    },
+    {
+      "id": "one-leg-back-lever",
+      "nombre": "One Leg Back Lever",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "D30"
+    },
+    {
+      "id": "straddle-back-lever",
+      "nombre": "Straddle Back Lever",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/HXaG8mJmSnU?t=215",
+      "tipoEnlace": "youtube",
+      "celda": "D31"
+    },
+    {
+      "id": "back-lever",
+      "nombre": "Back Lever",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=HXaG8mJmSnU",
+      "tipoEnlace": "youtube",
+      "celda": "D32"
+    },
+    {
+      "id": "back-lever-pullout",
+      "nombre": "Back Lever Pullout",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "D33"
+    },
+    {
+      "id": "hanging-pull-fl-to-inv",
+      "nombre": "Hanging Pull FL to Inv",
+      "patron": "tiron_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "D42"
+    },
+    {
+      "id": "german-hang-pullout",
+      "nombre": "German Hang Pullout",
+      "patron": "tiron_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "D45"
+    },
+    {
+      "id": "bent-arm-pull-up-to-bl",
+      "nombre": "Bent Arm Pull Up to BL",
+      "patron": "tiron_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "D46"
+    },
+    {
+      "id": "handstand-lower-to-bl",
+      "nombre": "Handstand Lower to BL",
+      "patron": "tiron_horizontal",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=dJ0DzpxjZRs",
+      "tipoEnlace": "youtube",
+      "celda": "D47"
+    },
+    {
+      "id": "adv-tuck-skin-the-cat",
+      "nombre": "Adv Tuck Skin the Cat",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "E10"
+    },
+    {
+      "id": "one-leg-front-lever",
+      "nombre": "One Leg Front Lever",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=HzcWRdP78Wo",
+      "tipoEnlace": "youtube",
+      "celda": "E35"
+    },
+    {
+      "id": "straddle-font-lever",
+      "nombre": "Straddle Font Lever",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=PR-mHqduhtQ",
+      "tipoEnlace": "youtube",
+      "celda": "E36"
+    },
+    {
+      "id": "tuck-skin-the-cat",
+      "nombre": "Tuck Skin the Cat",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=2T_wIiM8x8I",
+      "tipoEnlace": "youtube",
+      "celda": "F9"
+    },
+    {
+      "id": "adv-tuck-front-lever",
+      "nombre": "Adv Tuck Front Lever",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=NicnELGtOSE",
+      "tipoEnlace": "youtube",
+      "celda": "F28"
+    },
+    {
+      "id": "german-hang",
+      "nombre": "German Hang",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=5KaDOUeMY98",
+      "tipoEnlace": "youtube",
+      "celda": "G8"
+    },
+    {
+      "id": "pike-skin-the-cat",
+      "nombre": "Pike Skin the Cat",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=ImOhdGiaQqY&feature=youtu.be",
+      "tipoEnlace": "youtube",
+      "celda": "G11"
+    },
+    {
+      "id": "tuck-font-lever",
+      "nombre": "Tuck Font Lever",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=JxlKAuD9gkA",
+      "tipoEnlace": "youtube",
+      "celda": "G19"
+    },
+    {
+      "id": "front-lever",
+      "nombre": "Front Lever",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/ZqCLG0hiRco?t=8",
+      "tipoEnlace": "youtube",
+      "celda": "G37"
+    },
+    {
+      "id": "fl-to-inverted",
+      "nombre": "FL to Inverted",
+      "patron": "tiron_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "G41"
+    },
+    {
+      "id": "360-pull",
+      "nombre": "360° Pull",
+      "patron": "tiron_horizontal",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=1k-FRtD2Wq8",
+      "tipoEnlace": "youtube",
+      "celda": "H43"
+    },
+    {
+      "id": "iron-cross-progression",
+      "nombre": "Iron Cross Progression",
+      "patron": "tiron_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "L45"
+    },
+    {
+      "id": "l-hang",
+      "nombre": "L-Hang",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=4Ii0HKuXCHk",
+      "tipoEnlace": "youtube",
+      "celda": "N14"
+    },
+    {
+      "id": "vertical-row",
+      "nombre": "Vertical Row",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/rloXYB8M3vU",
+      "tipoEnlace": "youtube",
+      "celda": "O8"
+    },
+    {
+      "id": "incline-row",
+      "nombre": "Incline Row",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=LR2EnFWpVao",
+      "tipoEnlace": "youtube",
+      "celda": "O9"
+    },
+    {
+      "id": "archer-row",
+      "nombre": "Archer Row",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=067f1CA6OvE",
+      "tipoEnlace": "youtube",
+      "celda": "O19"
+    },
+    {
+      "id": "archer-in-row",
+      "nombre": "Archer-In Row",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=067f1CA6OvE",
+      "tipoEnlace": "youtube",
+      "celda": "O28"
+    },
+    {
+      "id": "str-oa-row",
+      "nombre": "Str OA Row",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "O29"
+    },
+    {
+      "id": "one-arm-row",
+      "nombre": "One Arm Row",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=67Lp_DeX3-c",
+      "tipoEnlace": "youtube",
+      "celda": "O30"
+    },
+    {
+      "id": "tuck-icm",
+      "nombre": "Tuck ICM",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "O35"
+    },
+    {
+      "id": "tuck-fl-row",
+      "nombre": "Tuck FL Row",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=VUe3M0iLPG0&feature=youtu.be",
+      "tipoEnlace": "youtube",
+      "celda": "O36"
+    },
+    {
+      "id": "adv-tuck-fl-row",
+      "nombre": "Adv Tuck FL Row",
+      "patron": "tiron_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "O37"
+    },
+    {
+      "id": "straddle-fl-row",
+      "nombre": "Straddle FL Row",
+      "patron": "tiron_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "O41"
+    },
+    {
+      "id": "front-lever-row",
+      "nombre": "Front Lever Row",
+      "patron": "tiron_horizontal",
+      "nivel": "avanzado",
+      "enlace": "https://youtu.be/SFicccDgjUI",
+      "tipoEnlace": "youtube",
+      "celda": "O42"
+    },
+    {
+      "id": "wide-row",
+      "nombre": "Wide Row",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "http://www.youtube.com/watch?v=1yMRvsuk9Xg",
+      "tipoEnlace": "youtube",
+      "celda": "P11"
+    },
+    {
+      "id": "iron-cross",
+      "nombre": "Iron Cross",
+      "patron": "tiron_horizontal",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=8HuF1nrZSGA",
+      "tipoEnlace": "youtube",
+      "celda": "P46"
+    },
+    {
+      "id": "row",
+      "nombre": "Row",
+      "patron": "tiron_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=JkG2aQO7sF8",
+      "tipoEnlace": "youtube",
+      "celda": "Q10"
+    },
+    {
+      "id": "iron-cross-to-bl",
+      "nombre": "Iron Cross to BL",
+      "patron": "tiron_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "S47"
+    },
+    {
+      "id": "ring-l-sit-pull-up",
+      "nombre": "Ring L-Sit Pull Up",
+      "patron": "tiron_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=Aa9U0XNNBfU",
+      "tipoEnlace": "youtube",
+      "celda": "W14"
+    },
+    {
+      "id": "ring-wide-pull-up",
+      "nombre": "Ring Wide Pull Up",
+      "patron": "tiron_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "W35"
+    },
+    {
+      "id": "ring-wide-l-pull-up",
+      "nombre": "Ring Wide L-Pull Up",
+      "patron": "tiron_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "W36"
+    },
+    {
+      "id": "typewriter-pull-up",
+      "nombre": "Typewriter Pull Up",
+      "patron": "tiron_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/vdjWgw98EeI?t=92",
+      "tipoEnlace": "youtube",
+      "celda": "W37"
+    },
+    {
+      "id": "archer-pull-up",
+      "nombre": "Archer Pull Up",
+      "patron": "tiron_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/vdjWgw98EeI?t=1m52s",
+      "tipoEnlace": "youtube",
+      "celda": "W38"
+    },
+    {
+      "id": "oa-pull-up-neg",
+      "nombre": "OA Pull Up Neg",
+      "patron": "tiron_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=QhJzZAJjcXg",
+      "tipoEnlace": "youtube",
+      "celda": "W39"
+    },
+    {
+      "id": "one-arm-pull-up",
+      "nombre": "One Arm Pull Up",
+      "patron": "tiron_vertical",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=vdjWgw98EeI",
+      "tipoEnlace": "youtube",
+      "celda": "W41"
+    },
+    {
+      "id": "high-one-arm-pull-up",
+      "nombre": "High One Arm Pull Up",
+      "patron": "tiron_vertical",
+      "nivel": "elite",
+      "enlace": "https://www.youtube.com/watch?v=OAZ63ZqZ4_E",
+      "tipoEnlace": "youtube",
+      "celda": "W48"
+    },
+    {
+      "id": "scapular-pull",
+      "nombre": "Scapular Pull",
+      "patron": "tiron_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/FgYoc4O-cio?t=1m21s",
+      "tipoEnlace": "youtube",
+      "celda": "X8"
+    },
+    {
+      "id": "pull-up-negative",
+      "nombre": "Pull Up Negative",
+      "patron": "tiron_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=gbPURTSxQLY",
+      "tipoEnlace": "youtube",
+      "celda": "X10"
+    },
+    {
+      "id": "wide-muscle-up",
+      "nombre": "Wide Muscle Up",
+      "patron": "tiron_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "X31"
+    },
+    {
+      "id": "strict-bar-mu",
+      "nombre": "Strict Bar MU",
+      "patron": "tiron_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=t8_M2aHiNDk",
+      "tipoEnlace": "youtube",
+      "celda": "X32"
+    },
+    {
+      "id": "l-sit-muscle-up",
+      "nombre": "L-Sit Muscle Up",
+      "patron": "tiron_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "X33"
+    },
+    {
+      "id": "oa-straight-mu",
+      "nombre": "OA Straight MU",
+      "patron": "tiron_vertical",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=ke1sbJLeshg",
+      "tipoEnlace": "youtube",
+      "celda": "X43"
+    },
+    {
+      "id": "arch-hang",
+      "nombre": "Arch Hang",
+      "patron": "tiron_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/C995b3KLXS4?t=7s",
+      "tipoEnlace": "youtube",
+      "celda": "Y9"
+    },
+    {
+      "id": "l-sit-pull-up",
+      "nombre": "L-Sit Pull Up",
+      "patron": "tiron_vertical",
+      "nivel": "principiante",
+      "enlace": "http://www.youtube.com/watch?v=quFBLtkxMRM",
+      "tipoEnlace": "youtube",
+      "celda": "Y17"
+    },
+    {
+      "id": "c2b-pull-up",
+      "nombre": "C2B Pull Up",
+      "patron": "tiron_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=PmdNNN8nLGI",
+      "tipoEnlace": "youtube",
+      "celda": "Y19"
+    },
+    {
+      "id": "kipping-mu",
+      "nombre": "Kipping MU",
+      "patron": "tiron_vertical",
+      "nivel": "principiante",
+      "enlace": "http://www.youtube.com/watch?v=Fpk1a_PxEw4",
+      "tipoEnlace": "youtube",
+      "celda": "Y21"
+    },
+    {
+      "id": "pullover",
+      "nombre": "Pullover",
+      "patron": "tiron_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/eTq8oqjm2Wc?list=PLOj76wV2WfPvMTkUMXbu6gV62XSsdnMRh&t=48",
+      "tipoEnlace": "youtube",
+      "celda": "Y28"
+    },
+    {
+      "id": "mu-neg",
+      "nombre": "MU Neg",
+      "patron": "tiron_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=WKf1PfMqfmU",
+      "tipoEnlace": "youtube",
+      "celda": "Z20"
+    },
+    {
+      "id": "muscle-up",
+      "nombre": "Muscle Up",
+      "patron": "tiron_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=2FZ9t2vl1kc",
+      "tipoEnlace": "youtube",
+      "celda": "Z30"
+    },
+    {
+      "id": "pull-up",
+      "nombre": "Pull Up",
+      "patron": "tiron_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=30NjUye3y6Q",
+      "tipoEnlace": "youtube",
+      "celda": "AA11"
+    },
+    {
+      "id": "support-press",
+      "nombre": "Support Press",
+      "patron": "tiron_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/w6uo90PAIfI?t=84",
+      "tipoEnlace": "youtube",
+      "celda": "AE24"
+    },
+    {
+      "id": "tuck-flag",
+      "nombre": "Tuck Flag",
+      "patron": "tiron_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=9458-nNR90M",
+      "tipoEnlace": "youtube",
+      "celda": "AE25"
+    },
+    {
+      "id": "side-plank",
+      "nombre": "Side Plank",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/44ScXWFaVBs?t=74",
+      "tipoEnlace": "youtube",
+      "celda": "AG10"
+    },
+    {
+      "id": "vertical-flag",
+      "nombre": "Vertical Flag",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/5PA4zMBwzZo?t=345",
+      "tipoEnlace": "youtube",
+      "celda": "AG28"
+    },
+    {
+      "id": "adv-tuck-flag",
+      "nombre": "Adv Tuck Flag",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AG29"
+    },
+    {
+      "id": "straddle-flag",
+      "nombre": "Straddle Flag",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/lczvDH9Fze4?t=198",
+      "tipoEnlace": "youtube",
+      "celda": "AG30"
+    },
+    {
+      "id": "human-flag",
+      "nombre": "Human Flag",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/lczvDH9Fze4?t=204",
+      "tipoEnlace": "youtube",
+      "celda": "AG31"
+    },
+    {
+      "id": "oa-elbow-lever-press-to-oa-hs",
+      "nombre": "OA Elbow Lever Press to OA HS",
+      "patron": "empuje_vertical",
+      "nivel": "elite",
+      "enlace": "https://youtu.be/Ly1SSSyns-s?t=144",
+      "tipoEnlace": "youtube",
+      "celda": "AG50"
+    },
+    {
+      "id": "tuck-l-sit-dip",
+      "nombre": "Tuck L-Sit Dip",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AI11"
+    },
+    {
+      "id": "foot-sup-l-sit",
+      "nombre": "Foot Sup L-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/IUZJoSP66HI?t=68",
+      "tipoEnlace": "youtube",
+      "celda": "AI14"
+    },
+    {
+      "id": "one-leg-l-sit",
+      "nombre": "One Leg L-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/IUZJoSP66HI?t=150",
+      "tipoEnlace": "youtube",
+      "celda": "AI15"
+    },
+    {
+      "id": "tuck-l-sit",
+      "nombre": "Tuck L-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/IUZJoSP66HI?t=178",
+      "tipoEnlace": "youtube",
+      "celda": "AI16"
+    },
+    {
+      "id": "one-leg-bent-l-sit",
+      "nombre": "One Leg Bent L-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AI17"
+    },
+    {
+      "id": "l-sit",
+      "nombre": "L-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/4bzLorsqBNc?t=17",
+      "tipoEnlace": "youtube",
+      "celda": "AI18"
+    },
+    {
+      "id": "straddle-l-sit",
+      "nombre": "Straddle L-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AI19"
+    },
+    {
+      "id": "rto-l-sit",
+      "nombre": "RTO L-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AI37"
+    },
+    {
+      "id": "45-v-sit",
+      "nombre": "45° V-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=GbZeD4q_cSE",
+      "tipoEnlace": "youtube",
+      "celda": "AI38"
+    },
+    {
+      "id": "90-v-sit",
+      "nombre": "90° V-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=wYFR1dvYZF4",
+      "tipoEnlace": "youtube",
+      "celda": "AI39"
+    },
+    {
+      "id": "120-v-sit",
+      "nombre": "120° V-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AI43"
+    },
+    {
+      "id": "140-v-sit",
+      "nombre": "140° V-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AI44"
+    },
+    {
+      "id": "155-v-sit",
+      "nombre": "155° V-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AI45"
+    },
+    {
+      "id": "170-v-sit",
+      "nombre": "170° V-Sit",
+      "patron": "empuje_vertical",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AI46"
+    },
+    {
+      "id": "manna",
+      "nombre": "Manna",
+      "patron": "empuje_vertical",
+      "nivel": "elite",
+      "enlace": "https://www.youtube.com/watch?v=rX4zPm95dAY&feature=youtu.be",
+      "tipoEnlace": "youtube",
+      "celda": "AI48"
+    },
+    {
+      "id": "sup-hold",
+      "nombre": "Sup Hold",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "http://antranik.org/wp-content/uploads/2014/01/antranik-holding-support-hold-on-parallel-bars.jpg",
+      "tipoEnlace": "imagen",
+      "celda": "AJ8"
+    },
+    {
+      "id": "dip-neg",
+      "nombre": "Dip Neg",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=jWHKAXYNKfw",
+      "tipoEnlace": "youtube",
+      "celda": "AJ9"
+    },
+    {
+      "id": "l-sit-dip",
+      "nombre": "L-Sit Dip",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=q4hdSdt8fHk",
+      "tipoEnlace": "youtube",
+      "celda": "AJ12"
+    },
+    {
+      "id": "ring-sup-hold",
+      "nombre": "Ring Sup Hold",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/9PKChU9Ozs8",
+      "tipoEnlace": "youtube",
+      "celda": "AK21"
+    },
+    {
+      "id": "rto-sup-hold",
+      "nombre": "RTO Sup Hold",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/9PKChU9Ozs8?t=147",
+      "tipoEnlace": "youtube",
+      "celda": "AK22"
+    },
+    {
+      "id": "ring-dip-neg",
+      "nombre": "Ring Dip Neg",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AK23"
+    },
+    {
+      "id": "rto-dip",
+      "nombre": "RTO Dip",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AK25"
+    },
+    {
+      "id": "bulgarian-dip",
+      "nombre": "Bulgarian Dip",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=9mKyrPmmPt0",
+      "tipoEnlace": "youtube",
+      "celda": "AK26"
+    },
+    {
+      "id": "ring-l-sit-dip",
+      "nombre": "Ring L-Sit Dip",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=zMJpC7y-6SE",
+      "tipoEnlace": "youtube",
+      "celda": "AK32"
+    },
+    {
+      "id": "ring-wide-dip",
+      "nombre": "Ring Wide Dip",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AK33"
+    },
+    {
+      "id": "rto-45-dip",
+      "nombre": "RTO 45° Dip",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AK34"
+    },
+    {
+      "id": "rto-90-dip",
+      "nombre": "RTO 90° Dip",
+      "patron": "empuje_vertical",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=ParZpV9Ef3g",
+      "tipoEnlace": "youtube",
+      "celda": "AK41"
+    },
+    {
+      "id": "dip",
+      "nombre": "Dip",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=2z8JmcrW-As",
+      "tipoEnlace": "youtube",
+      "celda": "AL10"
+    },
+    {
+      "id": "ring-dip",
+      "nombre": "Ring Dip",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=DaNedgnJjB0",
+      "tipoEnlace": "youtube",
+      "celda": "AL24"
+    },
+    {
+      "id": "rto-75-dip",
+      "nombre": "RTO 75° Dip",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AO35"
+    },
+    {
+      "id": "oa-head-bridge",
+      "nombre": "OA Head Bridge",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AQ28"
+    },
+    {
+      "id": "oa-bridge",
+      "nombre": "OA Bridge",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/NcwijTIZyTU",
+      "tipoEnlace": "youtube",
+      "celda": "AQ29"
+    },
+    {
+      "id": "reverse-plank",
+      "nombre": "Reverse Plank",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/44ScXWFaVBs?t=244",
+      "tipoEnlace": "youtube",
+      "celda": "AS13"
+    },
+    {
+      "id": "shoulder-bridge",
+      "nombre": "Shoulder Bridge",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=aFfbS-hqOcQ",
+      "tipoEnlace": "youtube",
+      "celda": "AS14"
+    },
+    {
+      "id": "table-bridge",
+      "nombre": "Table Bridge",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/Q7dwu5H6c_0?t=50",
+      "tipoEnlace": "youtube",
+      "celda": "AS15"
+    },
+    {
+      "id": "angled-bridge",
+      "nombre": "Angled Bridge",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=ciaiYLEBC80",
+      "tipoEnlace": "youtube",
+      "celda": "AS16"
+    },
+    {
+      "id": "head-bridge",
+      "nombre": "Head Bridge",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=SNPUXA8V1qc",
+      "tipoEnlace": "youtube",
+      "celda": "AS17"
+    },
+    {
+      "id": "bridge-wheel",
+      "nombre": "Bridge / Wheel",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=m-yYUvddRss",
+      "tipoEnlace": "youtube",
+      "celda": "AS18"
+    },
+    {
+      "id": "decline-bridge",
+      "nombre": "Decline Bridge",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/QjNWHMON6Tc?t=75",
+      "tipoEnlace": "youtube",
+      "celda": "AS19"
+    },
+    {
+      "id": "one-leg-bridge",
+      "nombre": "One Leg Bridge",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AS20"
+    },
+    {
+      "id": "decline-ol-bridge",
+      "nombre": "Decline OL Bridge",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AS21"
+    },
+    {
+      "id": "tuck-handstand",
+      "nombre": "Tuck Handstand",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/VtipeT7CMK0?t=154",
+      "tipoEnlace": "youtube",
+      "celda": "AS38"
+    },
+    {
+      "id": "oa-hs-progression",
+      "nombre": "OA HS Progression",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://gmb.io/oahs/",
+      "tipoEnlace": "otro",
+      "celda": "AS39"
+    },
+    {
+      "id": "straddle-oa-hs",
+      "nombre": "Straddle OA HS",
+      "patron": "empuje_vertical",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=l2yCzIknXxg",
+      "tipoEnlace": "youtube",
+      "celda": "AS41"
+    },
+    {
+      "id": "straight-oa-hs",
+      "nombre": "Straight OA HS",
+      "patron": "empuje_vertical",
+      "nivel": "avanzado",
+      "enlace": "https://youtu.be/vBg25G5ksbg?t=61",
+      "tipoEnlace": "youtube",
+      "celda": "AS42"
+    },
+    {
+      "id": "additional-hs-variations",
+      "nombre": "Additional HS Variations",
+      "patron": "empuje_vertical",
+      "nivel": "elite",
+      "enlace": "https://old.reddit.com/r/bodyweightfitness/comments/az79av/new_and_improved_bodyweight_fitness_progression/ei8psp5/",
+      "tipoEnlace": "reddit",
+      "celda": "AS49"
+    },
+    {
+      "id": "wall-plank",
+      "nombre": "Wall Plank",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/6jm4R3K4sJA?t=34",
+      "tipoEnlace": "youtube",
+      "celda": "AT8"
+    },
+    {
+      "id": "wall-headstand",
+      "nombre": "Wall Headstand",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/igdSYEx6Ydo?t=8",
+      "tipoEnlace": "youtube",
+      "celda": "AT9"
+    },
+    {
+      "id": "wall-handstand",
+      "nombre": "Wall Handstand",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=dRycbwdcz7Y",
+      "tipoEnlace": "youtube",
+      "celda": "AT10"
+    },
+    {
+      "id": "ring-wide-hs-pu",
+      "nombre": "Ring Wide HS PU",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AT35"
+    },
+    {
+      "id": "ring-strap-hs-pu",
+      "nombre": "Ring Strap HS PU",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=ak_3xbyfxpk",
+      "tipoEnlace": "youtube",
+      "celda": "AT36"
+    },
+    {
+      "id": "handstand",
+      "nombre": "Handstand",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=N3K9SMNKL7Y",
+      "tipoEnlace": "youtube",
+      "celda": "AU11"
+    },
+    {
+      "id": "wall-hes-pu-neg",
+      "nombre": "Wall HeS PU Neg",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "http://www.youtube.com/watch?v=Lj2KZwbr_jo",
+      "tipoEnlace": "youtube",
+      "celda": "AU24"
+    },
+    {
+      "id": "wall-hes-pu",
+      "nombre": "Wall HeS PU",
+      "patron": "empuje_vertical",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=DBv3BvBS4H8",
+      "tipoEnlace": "youtube",
+      "celda": "AU25"
+    },
+    {
+      "id": "ring-shld-stand",
+      "nombre": "Ring Shld Stand",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "AU32"
+    },
+    {
+      "id": "ring-hs",
+      "nombre": "Ring HS",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/UU2gnuYZYcE?t=137",
+      "tipoEnlace": "youtube",
+      "celda": "AU33"
+    },
+    {
+      "id": "ring-hs-push-up",
+      "nombre": "Ring HS Push Up",
+      "patron": "empuje_vertical",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=VYSQf6JhLro",
+      "tipoEnlace": "youtube",
+      "celda": "AU44"
+    },
+    {
+      "id": "wall-hs-pu",
+      "nombre": "Wall HS PU",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=r-aiCMOOhNQ",
+      "tipoEnlace": "youtube",
+      "celda": "AV28"
+    },
+    {
+      "id": "headstand-pu",
+      "nombre": "Headstand PU",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=DlG9vz-cxIA",
+      "tipoEnlace": "youtube",
+      "celda": "AV29"
+    },
+    {
+      "id": "hs-pu",
+      "nombre": "HS PU",
+      "patron": "empuje_vertical",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/CDCHdKDx0UY?t=69",
+      "tipoEnlace": "youtube",
+      "celda": "AX30"
+    },
+    {
+      "id": "pike-push-up",
+      "nombre": "Pike Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=1Jjjyp4uhks",
+      "tipoEnlace": "youtube",
+      "celda": "BC19"
+    },
+    {
+      "id": "decline-pike-pu",
+      "nombre": "Decline Pike PU",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=ZnsLpLhywgk&feature=youtu.be&t=50",
+      "tipoEnlace": "youtube",
+      "celda": "BC20"
+    },
+    {
+      "id": "diamond-push-up",
+      "nombre": "Diamond Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=_4EGPVJuqfA",
+      "tipoEnlace": "youtube",
+      "celda": "BD10"
+    },
+    {
+      "id": "pp-push-up",
+      "nombre": "PP Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "http://www.youtube.com/watch?v=Cdmg0CfMZeo",
+      "tipoEnlace": "youtube",
+      "celda": "BD17"
+    },
+    {
+      "id": "archer-push-up",
+      "nombre": "Archer Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/dyDBGkJWgZE?list=PLBF8536CA2AB746EC&t=19",
+      "tipoEnlace": "youtube",
+      "celda": "BD25"
+    },
+    {
+      "id": "ring-archer-pu",
+      "nombre": "Ring Archer PU",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=rkcrsEl58rs",
+      "tipoEnlace": "youtube",
+      "celda": "BD26"
+    },
+    {
+      "id": "incline-oa-pu",
+      "nombre": "Incline OA PU",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BD32"
+    },
+    {
+      "id": "straddle-oa-pu",
+      "nombre": "Straddle OA PU",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/75LWvxsorKI?t=180",
+      "tipoEnlace": "youtube",
+      "celda": "BD33"
+    },
+    {
+      "id": "ring-str-oa-pu",
+      "nombre": "Ring Str OA PU",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=jgc8mVcxwQE",
+      "tipoEnlace": "youtube",
+      "celda": "BD34"
+    },
+    {
+      "id": "one-arm-push-up",
+      "nombre": "One Arm Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/MlRCAJbwjMs?t=65",
+      "tipoEnlace": "youtube",
+      "celda": "BD35"
+    },
+    {
+      "id": "ring-oa-push-up",
+      "nombre": "Ring OA Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BD46"
+    },
+    {
+      "id": "ring-wall-maltese-pu",
+      "nombre": "Ring Wall Maltese PU",
+      "patron": "empuje_horizontal",
+      "nivel": "elite",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BD48"
+    },
+    {
+      "id": "incline-push-up",
+      "nombre": "Incline Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/4dF1DOWzf20?t=3m56s",
+      "tipoEnlace": "youtube",
+      "celda": "BE8"
+    },
+    {
+      "id": "rto-maltese-pu",
+      "nombre": "RTO Maltese PU",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=PLS2-32rAp0",
+      "tipoEnlace": "youtube",
+      "celda": "BE41"
+    },
+    {
+      "id": "ring-wall-pp-pu",
+      "nombre": "Ring Wall PP PU",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BE42"
+    },
+    {
+      "id": "wall-pp-push-up",
+      "nombre": "Wall PP Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=qxvE91nUaBE",
+      "tipoEnlace": "youtube",
+      "celda": "BE43"
+    },
+    {
+      "id": "wall-maltese-pu",
+      "nombre": "Wall Maltese PU",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BE44"
+    },
+    {
+      "id": "ring-wide-pu",
+      "nombre": "Ring Wide PU",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BF22"
+    },
+    {
+      "id": "ring-push-up",
+      "nombre": "Ring Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=eiMqSbh3IRM",
+      "tipoEnlace": "youtube",
+      "celda": "BF23"
+    },
+    {
+      "id": "rto-push-up",
+      "nombre": "RTO Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=MrlyEIpe0LI&t=2m55s",
+      "tipoEnlace": "youtube",
+      "celda": "BF28"
+    },
+    {
+      "id": "rto-archer-pu",
+      "nombre": "RTO Archer PU",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BF29"
+    },
+    {
+      "id": "rto-pp-pu",
+      "nombre": "RTO PP PU",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=-kwe1EOiWMY",
+      "tipoEnlace": "youtube",
+      "celda": "BF30"
+    },
+    {
+      "id": "push-up",
+      "nombre": "Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=IODxDxX7oi4",
+      "tipoEnlace": "youtube",
+      "celda": "BG9"
+    },
+    {
+      "id": "inverted-cross",
+      "nombre": "Inverted Cross",
+      "patron": "empuje_horizontal",
+      "nivel": "elite",
+      "enlace": "https://www.youtube.com/watch?v=5CO1lAO9R3M",
+      "tipoEnlace": "youtube",
+      "celda": "BG51"
+    },
+    {
+      "id": "ring-planche",
+      "nombre": "Ring Planche",
+      "patron": "empuje_horizontal",
+      "nivel": "elite",
+      "enlace": "https://youtu.be/4xVEZ_rELXI?t=58",
+      "tipoEnlace": "youtube",
+      "celda": "BH50"
+    },
+    {
+      "id": "straight-arm-frog-stand-crane-pose",
+      "nombre": "Straight Arm Frog Stand / Crane Pose",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/BCz9FCSVheg?t=50",
+      "tipoEnlace": "youtube",
+      "celda": "BN17"
+    },
+    {
+      "id": "tuck-planche",
+      "nombre": "Tuck Planche",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=VFYZh24e0RI",
+      "tipoEnlace": "youtube",
+      "celda": "BN28"
+    },
+    {
+      "id": "tuck-planche-pu",
+      "nombre": "Tuck Planche PU",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=LqsZUi5CF70",
+      "tipoEnlace": "youtube",
+      "celda": "BN33"
+    },
+    {
+      "id": "adv-tuck-pl-pu",
+      "nombre": "Adv Tuck PL PU",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BN34"
+    },
+    {
+      "id": "adv-tuck-pl",
+      "nombre": "Adv Tuck PL",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/oLUHPdRF2vo?t=131",
+      "tipoEnlace": "youtube",
+      "celda": "BN36"
+    },
+    {
+      "id": "str-planche",
+      "nombre": "Str Planche",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/dHLYwZV96zw?t=294",
+      "tipoEnlace": "youtube",
+      "celda": "BN37"
+    },
+    {
+      "id": "one-leg-planche",
+      "nombre": "One Leg Planche",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=Tnr69-nnsv8",
+      "tipoEnlace": "youtube",
+      "celda": "BN41"
+    },
+    {
+      "id": "planche",
+      "nombre": "Planche",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=acij_BzyXRg",
+      "tipoEnlace": "youtube",
+      "celda": "BN42"
+    },
+    {
+      "id": "sa-str-pl-to-hs",
+      "nombre": "SA Str PL to HS",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BN43"
+    },
+    {
+      "id": "str-planche-pu",
+      "nombre": "Str Planche PU",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=C9yattH2D2U",
+      "tipoEnlace": "youtube",
+      "celda": "BN45"
+    },
+    {
+      "id": "planche-push-up",
+      "nombre": "Planche Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "elite",
+      "enlace": "https://www.youtube.com/watch?v=AjDnc7s0XDQ",
+      "tipoEnlace": "youtube",
+      "celda": "BN48"
+    },
+    {
+      "id": "ring-planche-push-up",
+      "nombre": "Ring Planche Push Up",
+      "patron": "empuje_horizontal",
+      "nivel": "elite",
+      "enlace": "https://www.youtube.com/watch?v=G1g6AoGdx3M",
+      "tipoEnlace": "youtube",
+      "celda": "BN51"
+    },
+    {
+      "id": "ring-ol-planche-pu",
+      "nombre": "Ring OL Planche PU",
+      "patron": "empuje_horizontal",
+      "nivel": "elite",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BO50"
+    },
+    {
+      "id": "ol-planche-pu",
+      "nombre": "OL Planche PU",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BS46"
+    },
+    {
+      "id": "planche-lean",
+      "nombre": "Planche Lean",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/liXL9oE3KzE?t=23",
+      "tipoEnlace": "youtube",
+      "celda": "BU13"
+    },
+    {
+      "id": "frog-stand-crow-pose",
+      "nombre": "Frog Stand / Crow Pose",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/DgvjvwPGLPY?t=546",
+      "tipoEnlace": "youtube",
+      "celda": "BU14"
+    },
+    {
+      "id": "straddle-elbow-lever",
+      "nombre": "Straddle Elbow Lever",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/aFR4aY2RRTY?t=153",
+      "tipoEnlace": "youtube",
+      "celda": "BU21"
+    },
+    {
+      "id": "one-leg-elbow-lever",
+      "nombre": "One Leg Elbow Lever",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BU22"
+    },
+    {
+      "id": "elbow-lever",
+      "nombre": "Elbow Lever",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/UcDjtLoM91g?t=58",
+      "tipoEnlace": "youtube",
+      "celda": "BU23"
+    },
+    {
+      "id": "ring-elbow-lever",
+      "nombre": "Ring Elbow Lever",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BU28"
+    },
+    {
+      "id": "oa-straddle-elbow-lever",
+      "nombre": "OA Straddle Elbow Lever",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=R0AgR2nyBDM",
+      "tipoEnlace": "youtube",
+      "celda": "BU29"
+    },
+    {
+      "id": "one-arm-elbow-lever",
+      "nombre": "One Arm Elbow Lever",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=R0AgR2nyBDM",
+      "tipoEnlace": "youtube",
+      "celda": "BU30"
+    },
+    {
+      "id": "straddle-one-arm-plank",
+      "nombre": "Straddle One Arm Plank",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=lDiwfWLbuUg",
+      "tipoEnlace": "youtube",
+      "celda": "BV9"
+    },
+    {
+      "id": "ring-sa-frog-stand",
+      "nombre": "Ring SA Frog Stand",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BW32"
+    },
+    {
+      "id": "ring-tuck-planche",
+      "nombre": "Ring Tuck Planche",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=gsb0Eg1u0BY",
+      "tipoEnlace": "youtube",
+      "celda": "BW33"
+    },
+    {
+      "id": "ring-tuck-pl-pu",
+      "nombre": "Ring Tuck PL PU",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BW36"
+    },
+    {
+      "id": "ring-adv-tuck-pl-pu",
+      "nombre": "Ring Adv Tuck PL PU",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BW44"
+    },
+    {
+      "id": "ring-straddle-pl-pu",
+      "nombre": "Ring Straddle PL PU",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BW45"
+    },
+    {
+      "id": "ring-frog-stand",
+      "nombre": "Ring Frog Stand",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BX19"
+    },
+    {
+      "id": "ring-adv-tuck-pl",
+      "nombre": "Ring Adv Tuck PL",
+      "patron": "empuje_horizontal",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BX38"
+    },
+    {
+      "id": "ring-straddle-pl",
+      "nombre": "Ring Straddle PL",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=58LKLHlwTbI",
+      "tipoEnlace": "youtube",
+      "celda": "BX41"
+    },
+    {
+      "id": "ring-one-leg-pl",
+      "nombre": "Ring One Leg PL",
+      "patron": "empuje_horizontal",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "BX42"
+    },
+    {
+      "id": "ring-planche-2",
+      "nombre": "Ring Planche",
+      "patron": "empuje_horizontal",
+      "nivel": "elite",
+      "enlace": "https://youtu.be/4xVEZ_rELXI?t=58",
+      "tipoEnlace": "youtube",
+      "celda": "BY48"
+    },
+    {
+      "id": "maltese",
+      "nombre": "Maltese",
+      "patron": "empuje_horizontal",
+      "nivel": "elite",
+      "enlace": "https://www.youtube.com/watch?v=aqvGEQHxjIs",
+      "tipoEnlace": "youtube",
+      "celda": "BZ51"
+    },
+    {
+      "id": "plank",
+      "nombre": "Plank",
+      "patron": "empuje_horizontal",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=44ScXWFaVBs&feature=youtu.be&t=10s",
+      "tipoEnlace": "youtube",
+      "celda": "CB8"
+    },
+    {
+      "id": "oa-plank",
+      "nombre": "OA Plank",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=t5mFwzJBzwI",
+      "tipoEnlace": "youtube",
+      "celda": "CG14"
+    },
+    {
+      "id": "oa-ol-plank",
+      "nombre": "OA OL Plank",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=Nlu0vWJhss8",
+      "tipoEnlace": "youtube",
+      "celda": "CG15"
+    },
+    {
+      "id": "knees-ab-wheel",
+      "nombre": "Knees Ab Wheel",
+      "patron": "core",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=uYBOBBv9GzY",
+      "tipoEnlace": "youtube",
+      "celda": "CG36"
+    },
+    {
+      "id": "straight-leg-ab-wheel-ramp",
+      "nombre": "Straight Leg Ab Wheel Ramp",
+      "patron": "core",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CG37"
+    },
+    {
+      "id": "straight-leg-ab-wheel-neg",
+      "nombre": "Straight Leg Ab Wheel Neg",
+      "patron": "core",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CG38"
+    },
+    {
+      "id": "straight-leg-ab-wheel",
+      "nombre": "Straight Leg Ab Wheel",
+      "patron": "core",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=uYBOBBv9GzY",
+      "tipoEnlace": "youtube",
+      "celda": "CG39"
+    },
+    {
+      "id": "weighted-ab-wheel",
+      "nombre": "Weighted Ab Wheel",
+      "patron": "core",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CG43"
+    },
+    {
+      "id": "one-arm-ab-wheel",
+      "nombre": "One Arm Ab Wheel",
+      "patron": "core",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CG44"
+    },
+    {
+      "id": "straddle-one-leg-dragon-flag",
+      "nombre": "Straddle / One Leg Dragon Flag",
+      "patron": "core",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CH28"
+    },
+    {
+      "id": "rev-hyperextension",
+      "nombre": "Rev Hyperextension",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/ZeRsNzFcQLQ?t=45",
+      "tipoEnlace": "youtube",
+      "celda": "CI8"
+    },
+    {
+      "id": "hyperextension",
+      "nombre": "Hyperextension",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/ph3pddpKzzw?t=36",
+      "tipoEnlace": "youtube",
+      "celda": "CI9"
+    },
+    {
+      "id": "arch-body-hold",
+      "nombre": "Arch Body Hold",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/OgyqYuh41Mw?t=880",
+      "tipoEnlace": "youtube",
+      "celda": "CI10"
+    },
+    {
+      "id": "hanging-knees-to-chest",
+      "nombre": "Hanging Knees to Chest",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CI20"
+    },
+    {
+      "id": "hanging-leg-raise-t2b",
+      "nombre": "Hanging Leg Raise T2B",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=at_A-H6JTGk",
+      "tipoEnlace": "youtube",
+      "celda": "CI21"
+    },
+    {
+      "id": "ankle-weight-hlr-t2b",
+      "nombre": "Ankle Weight HLR T2B",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CI22"
+    },
+    {
+      "id": "one-arm-hlr-t2b",
+      "nombre": "One Arm HLR T2B",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CI23"
+    },
+    {
+      "id": "advanced-tuck-dragon-flag",
+      "nombre": "Advanced Tuck Dragon Flag",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CI26"
+    },
+    {
+      "id": "ring-ab-rollout",
+      "nombre": "Ring Ab Rollout",
+      "patron": "core",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=LBUfnmugKLw",
+      "tipoEnlace": "youtube",
+      "celda": "CI34"
+    },
+    {
+      "id": "banded-pallof-press",
+      "nombre": "Banded Pallof Press",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=AH_QZLm_0-s",
+      "tipoEnlace": "youtube",
+      "celda": "CJ12"
+    },
+    {
+      "id": "tuck-dragon-flag-negative",
+      "nombre": "Tuck Dragon Flag Negative",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/Gcp8zHakjTA?t=108",
+      "tipoEnlace": "youtube",
+      "celda": "CJ25"
+    },
+    {
+      "id": "ankle-weight-dragon-flag",
+      "nombre": "Ankle Weight Dragon Flag",
+      "patron": "core",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CJ30"
+    },
+    {
+      "id": "ring-pallof-press",
+      "nombre": "Ring Pallof Press",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CK13"
+    },
+    {
+      "id": "one-arm-dragon-press",
+      "nombre": "One Arm Dragon Press",
+      "patron": "core",
+      "nivel": "avanzado",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CK41"
+    },
+    {
+      "id": "oa-dragon-flag",
+      "nombre": "OA Dragon Flag",
+      "patron": "core",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=pG4GJFAmm3Q",
+      "tipoEnlace": "youtube",
+      "celda": "CM31"
+    },
+    {
+      "id": "ol-dragon-press",
+      "nombre": "OL Dragon Press",
+      "patron": "core",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CM32"
+    },
+    {
+      "id": "dragon-flag",
+      "nombre": "Dragon Flag",
+      "patron": "core",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=moyFIvRrS0s",
+      "tipoEnlace": "youtube",
+      "celda": "CN29"
+    },
+    {
+      "id": "dragon-press",
+      "nombre": "Dragon Press",
+      "patron": "core",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=syeBbDAR-DM",
+      "tipoEnlace": "youtube",
+      "celda": "CN33"
+    },
+    {
+      "id": "hollow-hold",
+      "nombre": "Hollow Hold",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/XzQe1S91Fr0?t=11",
+      "tipoEnlace": "youtube",
+      "celda": "CR15"
+    },
+    {
+      "id": "tuck-up-crunch",
+      "nombre": "Tuck Up Crunch",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=YojoDZY31fM",
+      "tipoEnlace": "youtube",
+      "celda": "CR16"
+    },
+    {
+      "id": "seated-pike-leg-lift",
+      "nombre": "Seated Pike Leg Lift",
+      "patron": "core",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=2kMkNFRbLJQ&feature=youtu.be&t=1m8s",
+      "tipoEnlace": "youtube",
+      "celda": "CR17"
+    },
+    {
+      "id": "assisted-squat",
+      "nombre": "Assisted Squat",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=OuR_Fp7AB0c",
+      "tipoEnlace": "youtube",
+      "celda": "CV8"
+    },
+    {
+      "id": "parallel-squat",
+      "nombre": "Parallel Squat",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CV9"
+    },
+    {
+      "id": "full-squat",
+      "nombre": "Full Squat",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=zJBLDJMJiDE",
+      "tipoEnlace": "youtube",
+      "celda": "CV10"
+    },
+    {
+      "id": "cossack-squat",
+      "nombre": "Cossack Squat",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=YvxmS5BIPi8",
+      "tipoEnlace": "youtube",
+      "celda": "CV20"
+    },
+    {
+      "id": "partial-pistol-squat",
+      "nombre": "Partial Pistol Squat",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=z8uO1zYI4Xk",
+      "tipoEnlace": "youtube",
+      "celda": "CV21"
+    },
+    {
+      "id": "assisted-pistol-squat",
+      "nombre": "Assisted Pistol Squat",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CV22"
+    },
+    {
+      "id": "pistol-squat",
+      "nombre": "Pistol Squat",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/0SN8ZaxOBpA?t=30s",
+      "tipoEnlace": "youtube",
+      "celda": "CV23"
+    },
+    {
+      "id": "weighted-pistol-squat",
+      "nombre": "Weighted Pistol Squat",
+      "patron": "piernas",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CV28"
+    },
+    {
+      "id": "natural-one-leg-press",
+      "nombre": "Natural One Leg Press",
+      "patron": "piernas",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=g5p1FVxOHX8",
+      "tipoEnlace": "youtube",
+      "celda": "CV29"
+    },
+    {
+      "id": "two-hand-shrimp-squat",
+      "nombre": "Two Hand Shrimp Squat",
+      "patron": "piernas",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/_FBuC-VPbRY?t=56",
+      "tipoEnlace": "youtube",
+      "celda": "CV32"
+    },
+    {
+      "id": "elevated-2h-shrimp-squat",
+      "nombre": "Elevated 2H Shrimp Squat",
+      "patron": "piernas",
+      "nivel": "intermedio",
+      "enlace": "https://youtu.be/52qFFMdlPFA?t=17",
+      "tipoEnlace": "youtube",
+      "celda": "CV33"
+    },
+    {
+      "id": "elevated-friction-pistol-squat",
+      "nombre": "Elevated Friction Pistol Squat",
+      "patron": "piernas",
+      "nivel": "avanzado",
+      "enlace": "https://youtu.be/nijCCcCTFVk?t=75",
+      "tipoEnlace": "youtube",
+      "celda": "CV41"
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "nombre": "Bulgarian Split Squat",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=kkdmHTASZg8&feature=youtu.be&t=1m15s",
+      "tipoEnlace": "youtube",
+      "celda": "CW14"
+    },
+    {
+      "id": "beginner-shrimp-squat",
+      "nombre": "Beginner Shrimp Squat",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "http://www.youtube.com/watch?v=Dpgn6eRtsdw",
+      "tipoEnlace": "youtube",
+      "celda": "CW25"
+    },
+    {
+      "id": "nordic-curl-arms-overhead",
+      "nombre": "Nordic Curl Arms Overhead",
+      "patron": "piernas",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CW37"
+    },
+    {
+      "id": "deep-step-up",
+      "nombre": "Deep Step Up",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=bVRLKMEKOmo",
+      "tipoEnlace": "youtube",
+      "celda": "CX18"
+    },
+    {
+      "id": "tuck-one-leg-nordic-curl",
+      "nombre": "Tuck One Leg Nordic Curl",
+      "patron": "piernas",
+      "nivel": "intermedio",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "CX38"
+    },
+    {
+      "id": "int-shrimp-squat",
+      "nombre": "Int Shrimp Squat",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/Dpgn6eRtsdw?t=28",
+      "tipoEnlace": "youtube",
+      "celda": "CY26"
+    },
+    {
+      "id": "shrimp-squat",
+      "nombre": "Shrimp Squat",
+      "patron": "piernas",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=_FBuC-VPbRY",
+      "tipoEnlace": "youtube",
+      "celda": "CY31"
+    },
+    {
+      "id": "nordic-curl-negative",
+      "nombre": "Nordic Curl Negative",
+      "patron": "piernas",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=_TOAv0YGGp4",
+      "tipoEnlace": "youtube",
+      "celda": "CY35"
+    },
+    {
+      "id": "step-up",
+      "nombre": "Step Up",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=487aR3A7HvM",
+      "tipoEnlace": "youtube",
+      "celda": "CZ17"
+    },
+    {
+      "id": "one-leg-nordic-curl",
+      "nombre": "One Leg Nordic Curl",
+      "patron": "piernas",
+      "nivel": "avanzado",
+      "enlace": "https://www.youtube.com/watch?v=nijCCcCTFVk&feature=youtu.be&t=111",
+      "tipoEnlace": "youtube",
+      "celda": "CZ43"
+    },
+    {
+      "id": "split-squat",
+      "nombre": "Split Squat",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "https://www.youtube.com/watch?v=NmyiMb2XYAM",
+      "tipoEnlace": "youtube",
+      "celda": "DA13"
+    },
+    {
+      "id": "nordic-curl",
+      "nombre": "Nordic Curl",
+      "patron": "piernas",
+      "nivel": "intermedio",
+      "enlace": "https://www.youtube.com/watch?v=d8AAPcYxPo8",
+      "tipoEnlace": "youtube",
+      "celda": "DB36"
+    },
+    {
+      "id": "ol-deadlift",
+      "nombre": "OL Deadlift",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": "https://youtu.be/JJom-_YS6Qs?t=194",
+      "tipoEnlace": "youtube",
+      "celda": "DC8"
+    },
+    {
+      "id": "90-hip-nc",
+      "nombre": "90° Hip NC",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "DC9"
+    },
+    {
+      "id": "45-hip-nc",
+      "nombre": "45° Hip NC",
+      "patron": "piernas",
+      "nivel": "principiante",
+      "enlace": null,
+      "tipoEnlace": null,
+      "celda": "DC10"
+    }
+  ],
+  "revisar": [
+    {
+      "celda": "D23",
+      "patron": "tiron_horizontal",
+      "contenido": "https://www.youtube.com/watch?v=5KaDOUeMY98"
+    },
+    {
+      "celda": "J25",
+      "patron": "tiron_horizontal",
+      "contenido": "https://www.youtube.com/watch?v=4Ii0HKuXCHk"
+    },
+    {
+      "celda": "CI50",
+      "patron": "core",
+      "contenido": "https://www.youtube.com/watch?v=8HuF1nrZSGA"
+    }
+  ]
+}
