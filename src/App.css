@@ -22,3 +22,11 @@ output.espera { border-color: var(--linea); }
 output.subir_peso, output.subir_variante, output.subir_reps { border-color: var(--verde); }
 .guardar { width: 100%; }
 .guardar:disabled { opacity: 0.5; }
+main {
+  padding-bottom: calc(6rem + env(safe-area-inset-bottom, 0px));
+}
+
+.guardar {
+  min-height: 3.25rem;
+  padding-block: 0.5rem;
+}

@@ -5,6 +5,7 @@ import { cadenas } from './datos/cadenas.json';
 import { useGuardado } from './almacen.js';
 import { ejerciciosDelDia, cantidadSeries, seriesCompletas, evaluar } from './sesion.js';
 import Ejercicio from './Ejercicio.jsx';
+import MiPlan from './MiPlan.jsx';
 import './App.css';
 
 const datos = { escaleras, cadenas };
@@ -17,6 +18,7 @@ export default function App() {
   const [dia, setDia] = useGuardado('proglog:dia', 1);
   const [modo, setModo] = useGuardado('proglog:modo', 'completo');
   const [aviso, setAviso] = useState('');
+  const [verPlan, setVerPlan] = useState(false);
   const clave = `${dia}-${modo}`;
 
   const items = ejerciciosDelDia(plan, dia, modo).map((ej) => {
@@ -32,6 +34,7 @@ export default function App() {
       aceptar: false,
       ...borrador[clave]?.[ej.id],
     };
+    entrada.filas = Array.from({ length: max }, (_, i) => entrada.filas[i] ?? {});
     const series = seriesCompletas(entrada.filas, min, Boolean(ej.rirObjetivo));
     const rango = entrada.rango.map(Number);
     const rangoValido = rango[0] > 0 && rango[0] <= rango[1];
@@ -47,6 +50,17 @@ export default function App() {
   const cambiar = (id, cambios) => {
     setAviso('');
     setBorrador((b) => ({ ...b, [clave]: { ...b[clave], [id]: { ...b[clave]?.[id], ...cambios } } }));
+  };
+
+  // Al cambiar el plan se descarta lo anotado sin guardar de ese ejercicio.
+  const limpiar = (id) => setBorrador((b) => Object.fromEntries(
+    Object.entries(b).map(([k, v]) => [k, Object.fromEntries(Object.entries(v).filter(([i]) => i !== id))])));
+  const guardarEjercicio = (nuevo) => {
+    const existe = plan.ejercicios.some((e) => e.id === nuevo.id);
+    setPlan({ ...plan, ejercicios: existe
+      ? plan.ejercicios.map((e) => (e.id === nuevo.id ? nuevo : e))
+      : [...plan.ejercicios, nuevo] });
+    limpiar(nuevo.id);
   };
 
   function guardar() {
@@ -87,9 +101,15 @@ export default function App() {
           ))}
           <button aria-pressed={modo === 'express'}
             onClick={() => setModo(modo === 'express' ? 'completo' : 'express')}>Express</button>
+          <button aria-pressed={verPlan} onClick={() => setVerPlan(!verPlan)}>Mi plan</button>
         </nav>
       </header>
 
+      {verPlan ? (
+        <MiPlan plan={plan} datos={datos} alGuardar={guardarEjercicio}
+          alBorrar={(id) => { setPlan({ ...plan, ejercicios: plan.ejercicios.filter((e) => e.id !== id) }); limpiar(id); }}
+          alRestaurar={() => { setPlan(planInicial); setBorrador({}); }} />
+      ) : (<>
       {plan.bloques.map((bloque) => {
         const delBloque = items.filter((i) => i.ej.bloque === bloque.id);
         if (!delBloque.length) return null;
@@ -108,6 +128,7 @@ export default function App() {
       <button className="guardar" disabled={!listos.length} onClick={guardar}>
         Guardar sesión ({listos.length} de {items.length})
       </button>
+      </>)}
     </main>
   );
 }
