@@ -1,122 +1,113 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useState } from 'react';
+import planInicial from './datos/mi_plan.json';
+import { escaleras } from './datos/escaleras.json';
+import { cadenas } from './datos/cadenas.json';
+import { useGuardado } from './almacen.js';
+import { ejerciciosDelDia, cantidadSeries, seriesCompletas, evaluar } from './sesion.js';
+import Ejercicio from './Ejercicio.jsx';
+import './App.css';
 
-function App() {
-  const [count, setCount] = useState(0)
+const datos = { escaleras, cadenas };
+const nuevoId = () => crypto.randomUUID?.() ?? String(Date.now());
+
+export default function App() {
+  const [plan, setPlan] = useGuardado('proglog:plan', planInicial);
+  const [sesiones, setSesiones] = useGuardado('proglog:sesiones', []);
+  const [borrador, setBorrador] = useGuardado('proglog:borrador', {});
+  const [dia, setDia] = useGuardado('proglog:dia', 1);
+  const [modo, setModo] = useGuardado('proglog:modo', 'completo');
+  const [aviso, setAviso] = useState('');
+  const clave = `${dia}-${modo}`;
+
+  const items = ejerciciosDelDia(plan, dia, modo).map((ej) => {
+    const { min, max } = cantidadSeries(ej, modo);
+    const entrada = {
+      carga: ej.estadoInicial?.ejercicioId
+        ? { ejercicioId: ej.estadoInicial.ejercicioId }
+        : ej.estadoInicial,
+      rango: ej.rango,
+      filas: Array.from({ length: max }, () => ({})),
+      molestia: 0,
+      comentario: '',
+      aceptar: false,
+      ...borrador[clave]?.[ej.id],
+    };
+    const series = seriesCompletas(entrada.filas, min, Boolean(ej.rirObjetivo));
+    const rango = entrada.rango.map(Number);
+    const rangoValido = rango[0] > 0 && rango[0] <= rango[1];
+    const registro = series && rangoValido && {
+      planId: ej.id, carga: entrada.carga, rango, series,
+      molestia: { nivel: entrada.molestia }, comentario: entrada.comentario,
+    };
+    const sugerencia = evaluar({ ej, registro, sesiones, datos });
+    return { ej, entrada, series, registro, sugerencia };
+  });
+  const listos = items.filter((i) => i.registro);
+
+  const cambiar = (id, cambios) => {
+    setAviso('');
+    setBorrador((b) => ({ ...b, [clave]: { ...b[clave], [id]: { ...b[clave]?.[id], ...cambios } } }));
+  };
+
+  function guardar() {
+    const bloques = plan.bloques
+      .map((bloque) => ({
+        tipo: bloque.formato === 'circuito' ? 'circuito' : 'suelto',
+        ejercicios: listos.filter((i) => i.ej.bloque === bloque.id).map((i) => i.registro),
+      }))
+      .filter((g) => g.ejercicios.length);
+    setSesiones([...sesiones, {
+      id: nuevoId(),
+      fecha: new Date().toLocaleDateString('sv-SE'),
+      dia, modo, grupos: bloques,
+    }]);
+    setPlan({
+      ...plan,
+      ejercicios: plan.ejercicios.map((ej) => {
+        const item = listos.find((i) => i.ej.id === ej.id);
+        if (!item) return ej;
+        const { entrada, sugerencia, registro } = item;
+        const paso = entrada.aceptar && sugerencia?.siguientePaso;
+        let estado = registro.carga;
+        if (paso) estado = paso.tipo === 'peso' ? { pesoKg: paso.hasta } : { ejercicioId: paso.ejercicioId };
+        return { ...ej, rango: registro.rango, estadoInicial: estado };
+      }),
+    });
+    setBorrador({ ...borrador, [clave]: {} });
+    setAviso(`Sesión guardada con ${listos.length} ejercicios.`);
+  }
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <main>
+      <header>
+        <h1>ProgLog</h1>
+        <nav>
+          {[1, 2, 3].map((d) => (
+            <button key={d} aria-pressed={dia === d} onClick={() => { setDia(d); setAviso(''); }}>Día {d}</button>
+          ))}
+          <button aria-pressed={modo === 'express'}
+            onClick={() => setModo(modo === 'express' ? 'completo' : 'express')}>Express</button>
+        </nav>
+      </header>
 
-      <div className="ticks"></div>
+      {plan.bloques.map((bloque) => {
+        const delBloque = items.filter((i) => i.ej.bloque === bloque.id);
+        if (!delBloque.length) return null;
+        return (
+          <section key={bloque.id}>
+            <h2>{bloque.id}. {bloque.nombre}{bloque.vueltas && ` (circuito, ${bloque.vueltas} vueltas)`}</h2>
+            {delBloque.map(({ ej, entrada, series, sugerencia }) => (
+              <Ejercicio key={ej.id} ej={ej} entrada={entrada} series={series} sugerencia={sugerencia}
+                datos={datos} cambiar={(c) => cambiar(ej.id, c)} />
+            ))}
+          </section>
+        );
+      })}
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+      <p role="status">{aviso}</p>
+      <button className="guardar" disabled={!listos.length} onClick={guardar}>
+        Guardar sesión ({listos.length} de {items.length})
+      </button>
+    </main>
+  );
 }
-
-export default App
