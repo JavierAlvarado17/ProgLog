@@ -1,0 +1,6 @@
+article label { display: grid; gap: 0.25rem; }
+article label.casilla { display: flex; align-items: center; gap: 0.4rem; min-height: 2.75rem; }
+.casilla input { min-height: 0; }
+.par { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; align-items: end; }
+.par input { width: 100%; }
+.item { display: flex; justify-content: space-between; align-items: center; width: 100%; margin-bottom: 0.4rem; text-align: left; }
